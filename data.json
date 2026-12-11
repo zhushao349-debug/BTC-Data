@@ -1,47 +1,40 @@
 {
-  "updated_at": "2026-12-11 22:51:38",
+  "updated_at": "2026-12-11 22:56:52",
   "BTCUSDT": {
     "ticker24h": {
-      "closeTime": 1797000698240,
-      "count": 6465482,
-      "firstId": 8498755563,
+      "closeTime": 1797001008294,
+      "count": 6511639,
+      "firstId": 8498787427,
       "highPrice": "48285.90",
-      "lastId": 8505221658,
-      "lastPrice": "45958.30",
-      "lastQty": "0.091",
-      "lowPrice": "45813.00",
-      "openPrice": "48152.60",
-      "openTime": 1796914260000,
-      "priceChange": "-2194.30",
-      "priceChangePercent": "-4.557",
-      "quoteVolume": "11995484781.94",
+      "lastId": 8505299689,
+      "lastPrice": "45740.90",
+      "lastQty": "0.006",
+      "lowPrice": "45710.30",
+      "openPrice": "48217.20",
+      "openTime": 1796914560000,
+      "priceChange": "-2476.30",
+      "priceChangePercent": "-5.136",
+      "quoteVolume": "12097098534.32",
       "symbol": "BTCUSDT",
-      "volume": "255276.359",
-      "weightedAvgPrice": "46990.19"
+      "volume": "257547.012",
+      "weightedAvgPrice": "46970.45"
     },
     "fundingRate": {
       "symbol": "BTCUSDT",
-      "markPrice": "45958.30000000",
-      "indexPrice": "45963.11543478",
-      "estimatedSettlePrice": "46273.01549622",
-      "lastFundingRate": "0.00000273",
+      "markPrice": "45732.10000000",
+      "indexPrice": "45767.29847826",
+      "estimatedSettlePrice": "46137.80675132",
+      "lastFundingRate": "0.00000314",
       "interestRate": "0.00010000",
       "nextFundingTime": 1797004800000,
-      "time": 1797000699000
+      "time": 1797001013000
     },
     "openInterest": {
       "symbol": "BTCUSDT",
-      "openInterest": "111646.927",
-      "time": 1797000693028
+      "openInterest": "111708.961",
+      "time": 1797001008676
     },
     "longShortAccount": [
-      {
-        "symbol": "BTCUSDT",
-        "longAccount": "0.6953",
-        "longShortRatio": "2.2819",
-        "shortAccount": "0.3047",
-        "timestamp": 1796991900000
-      },
       {
         "symbol": "BTCUSDT",
         "longAccount": "0.6946",
@@ -244,16 +237,16 @@
         "longShortRatio": "2.2404",
         "shortAccount": "0.3086",
         "timestamp": 1797000600000
+      },
+      {
+        "symbol": "BTCUSDT",
+        "longAccount": "0.6926",
+        "longShortRatio": "2.2531",
+        "shortAccount": "0.3074",
+        "timestamp": 1797000900000
       }
     ],
     "openInterestHist": [
-      {
-        "symbol": "BTCUSDT",
-        "sumOpenInterest": "112279.18500000",
-        "sumOpenInterestValue": "5252027297.15250000",
-        "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796991900000
-      },
       {
         "symbol": "BTCUSDT",
         "sumOpenInterest": "112252.52400000",
@@ -456,6 +449,13 @@
         "sumOpenInterestValue": "5112038789.92195800",
         "CMCCirculatingSupply": "20119925.00000000",
         "timestamp": 1797000600000
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sumOpenInterest": "111677.16500000",
+        "sumOpenInterestValue": "5115579415.87137600",
+        "CMCCirculatingSupply": "20119925.00000000",
+        "timestamp": 1797000900000
       }
     ],
     "klinesDaily": [
@@ -14449,67 +14449,53 @@
         1796947200000,
         "46903.60",
         "47470.50",
-        "45813.00",
-        "45945.20",
-        "152422.328",
+        "45710.30",
+        "45728.50",
+        "155747.923",
         1797033599999,
-        "7114882497.98030",
-        3841157,
-        "77609.818",
-        "3623929287.04020",
+        "7267262950.41350",
+        3920223,
+        "78969.377",
+        "3686241087.38080",
         "0"
       ]
     ]
   },
   "BTCUSDC": {
     "ticker24h": {
-      "closeTime": 1797000694796,
-      "count": 1597811,
-      "firstId": 678801793,
+      "closeTime": 1797001008692,
+      "count": 1606862,
+      "firstId": 678810032,
       "highPrice": "48270.8",
-      "lastId": 680399703,
-      "lastPrice": "45916.3",
-      "lastQty": "0.003",
-      "lowPrice": "45787.0",
-      "openPrice": "48130.9",
-      "openTime": 1796914260000,
-      "priceChange": "-2214.6",
-      "priceChangePercent": "-4.601",
-      "quoteVolume": "2604469220.3",
+      "lastId": 680416994,
+      "lastPrice": "45697.2",
+      "lastQty": "0.002",
+      "lowPrice": "45686.6",
+      "openPrice": "48199.9",
+      "openTime": 1796914560000,
+      "priceChange": "-2502.7",
+      "priceChangePercent": "-5.192",
+      "quoteVolume": "2632026262.8",
       "symbol": "BTCUSDC",
-      "volume": "55488.403",
-      "weightedAvgPrice": "46937.2"
+      "volume": "56099.624",
+      "weightedAvgPrice": "46917.0"
     },
     "fundingRate": {
       "symbol": "BTCUSDC",
-      "markPrice": "45937.89453957",
-      "indexPrice": "45955.14091772",
-      "estimatedSettlePrice": "46244.39710829",
-      "lastFundingRate": "-0.00000096",
+      "markPrice": "45703.05416692",
+      "indexPrice": "45739.78098421",
+      "estimatedSettlePrice": "46109.34111670",
+      "lastFundingRate": "-0.00000127",
       "interestRate": "0.00010000",
       "nextFundingTime": 1797004800000,
-      "time": 1797000701001
+      "time": 1797001015000
     },
     "openInterest": {
       "symbol": "BTCUSDC",
-      "openInterest": "31821.332",
-      "time": 1797000698632
+      "openInterest": "31801.759",
+      "time": 1797001014379
     },
     "longShortAccount": [
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.6996",
-        "longShortRatio": "2.3289",
-        "shortAccount": "0.3004",
-        "timestamp": 1796991600000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.6989",
-        "longShortRatio": "2.3212",
-        "shortAccount": "0.3011",
-        "timestamp": 1796991900000
-      },
       {
         "symbol": "BTCUSDC",
         "longAccount": "0.6979",
@@ -14705,23 +14691,23 @@
         "longShortRatio": "2.3625",
         "shortAccount": "0.2974",
         "timestamp": 1797000300000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7018",
+        "longShortRatio": "2.3535",
+        "shortAccount": "0.2982",
+        "timestamp": 1797000600000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7042",
+        "longShortRatio": "2.3807",
+        "shortAccount": "0.2958",
+        "timestamp": 1797000900000
       }
     ],
     "openInterestHist": [
-      {
-        "symbol": "BTCUSDC",
-        "sumOpenInterest": "31992.53800000",
-        "sumOpenInterestValue": "1498877806.89056130",
-        "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796991600000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "sumOpenInterest": "31973.27500000",
-        "sumOpenInterestValue": "1494795368.83500000",
-        "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796991900000
-      },
       {
         "symbol": "BTCUSDC",
         "sumOpenInterest": "31985.88700000",
@@ -14917,6 +14903,20 @@
         "sumOpenInterestValue": "1459267352.06200000",
         "CMCCirculatingSupply": "20119925.00000000",
         "timestamp": 1797000300000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "sumOpenInterest": "31834.95500000",
+        "sumOpenInterestValue": "1458299610.08692030",
+        "CMCCirculatingSupply": "20119925.00000000",
+        "timestamp": 1797000600000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "sumOpenInterest": "31808.68700000",
+        "sumOpenInterestValue": "1456062214.20449880",
+        "CMCCirculatingSupply": "20119925.00000000",
+        "timestamp": 1797000900000
       }
     ],
     "klinesDaily": [
@@ -28910,14 +28910,14 @@
         1796947200000,
         "46877.7",
         "47414.4",
-        "45787.0",
-        "45923.5",
-        "34247.392",
+        "45686.6",
+        "45696.0",
+        "35050.476",
         1797033599999,
-        "1597146291.7226",
-        956765,
-        "16874.825",
-        "787268358.7578",
+        "1633921219.6078",
+        974095,
+        "17253.501",
+        "804607422.2923",
         "0"
       ]
     ]
