@@ -1,478 +1,464 @@
 {
-  "updated_at": "2026-12-11 23:58:55",
+  "updated_at": "2026-12-12 12:51:00",
   "BTCUSDT": {
     "ticker24h": {
-      "closeTime": 1797004734259,
-      "count": 6507747,
-      "firstId": 8499513399,
-      "highPrice": "47729.70",
-      "lastId": 8506021805,
-      "lastPrice": "46706.10",
-      "lastQty": "0.010",
+      "closeTime": 1797051057121,
+      "count": 5617412,
+      "firstId": 8502740448,
+      "highPrice": "47735.60",
+      "lastId": 8508358413,
+      "lastPrice": "47600.10",
+      "lastQty": "0.193",
       "lowPrice": "45620.90",
-      "openPrice": "47375.50",
-      "openTime": 1796918280000,
-      "priceChange": "-669.40",
-      "priceChangePercent": "-1.413",
-      "quoteVolume": "12256831361.46",
+      "openPrice": "46693.10",
+      "openTime": 1796964600000,
+      "priceChange": "907.00",
+      "priceChangePercent": "1.942",
+      "quoteVolume": "10850256514.97",
       "symbol": "BTCUSDT",
-      "volume": "261939.958",
-      "weightedAvgPrice": "46792.52"
+      "volume": "232508.479",
+      "weightedAvgPrice": "46666.07"
     },
     "fundingRate": {
       "symbol": "BTCUSDT",
-      "markPrice": "46706.10000000",
-      "indexPrice": "46730.44717391",
-      "estimatedSettlePrice": "46489.72314481",
-      "lastFundingRate": "0.00000425",
+      "markPrice": "47600.00000000",
+      "indexPrice": "47629.84000000",
+      "estimatedSettlePrice": "47564.21746047",
+      "lastFundingRate": "0.00000287",
       "interestRate": "0.00010000",
-      "nextFundingTime": 1797004800000,
-      "time": 1797004736000
+      "nextFundingTime": 1797062400000,
+      "time": 1797051061000
     },
     "openInterest": {
       "symbol": "BTCUSDT",
-      "openInterest": "109424.552",
-      "time": 1797004731914
+      "openInterest": "107871.391",
+      "time": 1797051055431
     },
     "longShortAccount": [
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6916",
-        "longShortRatio": "2.2425",
-        "shortAccount": "0.3084",
-        "timestamp": 1796995800000
+        "longAccount": "0.7168",
+        "longShortRatio": "2.5311",
+        "shortAccount": "0.2832",
+        "timestamp": 1797042300000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6910",
-        "longShortRatio": "2.2362",
-        "shortAccount": "0.3090",
-        "timestamp": 1796996100000
+        "longAccount": "0.7163",
+        "longShortRatio": "2.5249",
+        "shortAccount": "0.2837",
+        "timestamp": 1797042600000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6909",
-        "longShortRatio": "2.2352",
-        "shortAccount": "0.3091",
-        "timestamp": 1796996400000
+        "longAccount": "0.7160",
+        "longShortRatio": "2.5211",
+        "shortAccount": "0.2840",
+        "timestamp": 1797042900000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6910",
-        "longShortRatio": "2.2362",
-        "shortAccount": "0.3090",
-        "timestamp": 1796996700000
+        "longAccount": "0.7156",
+        "longShortRatio": "2.5162",
+        "shortAccount": "0.2844",
+        "timestamp": 1797043200000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6906",
-        "longShortRatio": "2.2321",
-        "shortAccount": "0.3094",
-        "timestamp": 1796997000000
+        "longAccount": "0.7150",
+        "longShortRatio": "2.5088",
+        "shortAccount": "0.2850",
+        "timestamp": 1797043500000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6901",
-        "longShortRatio": "2.2268",
-        "shortAccount": "0.3099",
-        "timestamp": 1796997300000
+        "longAccount": "0.7150",
+        "longShortRatio": "2.5088",
+        "shortAccount": "0.2850",
+        "timestamp": 1797043800000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6898",
-        "longShortRatio": "2.2237",
-        "shortAccount": "0.3102",
-        "timestamp": 1796997600000
+        "longAccount": "0.7144",
+        "longShortRatio": "2.5014",
+        "shortAccount": "0.2856",
+        "timestamp": 1797044100000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6892",
-        "longShortRatio": "2.2175",
-        "shortAccount": "0.3108",
-        "timestamp": 1796997900000
+        "longAccount": "0.7142",
+        "longShortRatio": "2.4990",
+        "shortAccount": "0.2858",
+        "timestamp": 1797044400000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6899",
-        "longShortRatio": "2.2248",
-        "shortAccount": "0.3101",
-        "timestamp": 1796998200000
+        "longAccount": "0.7141",
+        "longShortRatio": "2.4977",
+        "shortAccount": "0.2859",
+        "timestamp": 1797044700000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6913",
-        "longShortRatio": "2.2394",
-        "shortAccount": "0.3087",
-        "timestamp": 1796998500000
+        "longAccount": "0.7141",
+        "longShortRatio": "2.4977",
+        "shortAccount": "0.2859",
+        "timestamp": 1797045000000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6936",
-        "longShortRatio": "2.2637",
-        "shortAccount": "0.3064",
-        "timestamp": 1796998800000
+        "longAccount": "0.7135",
+        "longShortRatio": "2.4904",
+        "shortAccount": "0.2865",
+        "timestamp": 1797045300000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6941",
-        "longShortRatio": "2.2690",
-        "shortAccount": "0.3059",
-        "timestamp": 1796999100000
+        "longAccount": "0.7133",
+        "longShortRatio": "2.4880",
+        "shortAccount": "0.2867",
+        "timestamp": 1797045600000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6939",
-        "longShortRatio": "2.2669",
-        "shortAccount": "0.3061",
-        "timestamp": 1796999400000
+        "longAccount": "0.7128",
+        "longShortRatio": "2.4819",
+        "shortAccount": "0.2872",
+        "timestamp": 1797045900000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6938",
-        "longShortRatio": "2.2658",
-        "shortAccount": "0.3062",
-        "timestamp": 1796999700000
+        "longAccount": "0.7122",
+        "longShortRatio": "2.4746",
+        "shortAccount": "0.2878",
+        "timestamp": 1797046200000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6939",
-        "longShortRatio": "2.2669",
-        "shortAccount": "0.3061",
-        "timestamp": 1797000000000
+        "longAccount": "0.7122",
+        "longShortRatio": "2.4746",
+        "shortAccount": "0.2878",
+        "timestamp": 1797046500000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6929",
-        "longShortRatio": "2.2563",
-        "shortAccount": "0.3071",
-        "timestamp": 1797000300000
+        "longAccount": "0.7125",
+        "longShortRatio": "2.4783",
+        "shortAccount": "0.2875",
+        "timestamp": 1797046800000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6914",
-        "longShortRatio": "2.2404",
-        "shortAccount": "0.3086",
-        "timestamp": 1797000600000
+        "longAccount": "0.7133",
+        "longShortRatio": "2.4880",
+        "shortAccount": "0.2867",
+        "timestamp": 1797047100000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6926",
-        "longShortRatio": "2.2531",
-        "shortAccount": "0.3074",
-        "timestamp": 1797000900000
+        "longAccount": "0.7137",
+        "longShortRatio": "2.4928",
+        "shortAccount": "0.2863",
+        "timestamp": 1797047400000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6901",
-        "longShortRatio": "2.2268",
-        "shortAccount": "0.3099",
-        "timestamp": 1797001200000
+        "longAccount": "0.7132",
+        "longShortRatio": "2.4868",
+        "shortAccount": "0.2868",
+        "timestamp": 1797047700000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6937",
-        "longShortRatio": "2.2648",
-        "shortAccount": "0.3063",
-        "timestamp": 1797001500000
+        "longAccount": "0.7132",
+        "longShortRatio": "2.4868",
+        "shortAccount": "0.2868",
+        "timestamp": 1797048000000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6948",
-        "longShortRatio": "2.2765",
-        "shortAccount": "0.3052",
-        "timestamp": 1797001800000
+        "longAccount": "0.7130",
+        "longShortRatio": "2.4843",
+        "shortAccount": "0.2870",
+        "timestamp": 1797048300000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6970",
-        "longShortRatio": "2.3003",
-        "shortAccount": "0.3030",
-        "timestamp": 1797002100000
+        "longAccount": "0.7131",
+        "longShortRatio": "2.4855",
+        "shortAccount": "0.2869",
+        "timestamp": 1797048600000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6968",
-        "longShortRatio": "2.2982",
-        "shortAccount": "0.3032",
-        "timestamp": 1797002400000
+        "longAccount": "0.7131",
+        "longShortRatio": "2.4855",
+        "shortAccount": "0.2869",
+        "timestamp": 1797048900000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.7017",
-        "longShortRatio": "2.3523",
-        "shortAccount": "0.2983",
-        "timestamp": 1797002700000
+        "longAccount": "0.7132",
+        "longShortRatio": "2.4868",
+        "shortAccount": "0.2868",
+        "timestamp": 1797049200000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6991",
-        "longShortRatio": "2.3234",
-        "shortAccount": "0.3009",
-        "timestamp": 1797003000000
+        "longAccount": "0.7130",
+        "longShortRatio": "2.4843",
+        "shortAccount": "0.2870",
+        "timestamp": 1797049500000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6997",
-        "longShortRatio": "2.3300",
-        "shortAccount": "0.3003",
-        "timestamp": 1797003300000
+        "longAccount": "0.7128",
+        "longShortRatio": "2.4819",
+        "shortAccount": "0.2872",
+        "timestamp": 1797049800000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6985",
-        "longShortRatio": "2.3167",
-        "shortAccount": "0.3015",
-        "timestamp": 1797003600000
+        "longAccount": "0.7134",
+        "longShortRatio": "2.4892",
+        "shortAccount": "0.2866",
+        "timestamp": 1797050100000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6978",
-        "longShortRatio": "2.3091",
-        "shortAccount": "0.3022",
-        "timestamp": 1797003900000
+        "longAccount": "0.7133",
+        "longShortRatio": "2.4880",
+        "shortAccount": "0.2867",
+        "timestamp": 1797050400000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.6974",
-        "longShortRatio": "2.3047",
-        "shortAccount": "0.3026",
-        "timestamp": 1797004200000
+        "longAccount": "0.7131",
+        "longShortRatio": "2.4855",
+        "shortAccount": "0.2869",
+        "timestamp": 1797050700000
       },
       {
         "symbol": "BTCUSDT",
-        "longAccount": "0.7025",
-        "longShortRatio": "2.3613",
-        "shortAccount": "0.2975",
-        "timestamp": 1797004500000
+        "longAccount": "0.7146",
+        "longShortRatio": "2.5039",
+        "shortAccount": "0.2854",
+        "timestamp": 1797051000000
       }
     ],
     "openInterestHist": [
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "112060.66100000",
-        "sumOpenInterestValue": "5234084529.72360000",
+        "sumOpenInterest": "108139.59400000",
+        "sumOpenInterestValue": "5120712566.76320000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796995800000
+        "timestamp": 1797042000000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111911.15500000",
-        "sumOpenInterestValue": "5221808065.64650000",
+        "sumOpenInterest": "108146.50700000",
+        "sumOpenInterestValue": "5123657062.13900000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796996100000
+        "timestamp": 1797042300000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111948.35900000",
-        "sumOpenInterestValue": "5231122919.35200000",
+        "sumOpenInterest": "108119.59000000",
+        "sumOpenInterestValue": "5125095617.13900000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796996400000
+        "timestamp": 1797042600000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111871.76300000",
-        "sumOpenInterestValue": "5222460462.98597050",
+        "sumOpenInterest": "108143.50000000",
+        "sumOpenInterestValue": "5127083335.00000000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796996700000
+        "timestamp": 1797042900000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111831.25800000",
-        "sumOpenInterestValue": "5211712624.61117000",
+        "sumOpenInterest": "108134.78400000",
+        "sumOpenInterestValue": "5122333904.60160000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997000000
+        "timestamp": 1797043200000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111818.75900000",
-        "sumOpenInterestValue": "5208428339.21280000",
+        "sumOpenInterest": "108147.43700000",
+        "sumOpenInterestValue": "5134115720.93210000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997300000
+        "timestamp": 1797043500000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111820.88600000",
-        "sumOpenInterestValue": "5206861281.96980000",
+        "sumOpenInterest": "108109.39400000",
+        "sumOpenInterestValue": "5125033931.96400000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997600000
+        "timestamp": 1797043800000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111828.26400000",
-        "sumOpenInterestValue": "5197788893.54640000",
+        "sumOpenInterest": "108037.44000000",
+        "sumOpenInterestValue": "5116797121.42080500",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997900000
+        "timestamp": 1797044100000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111650.67600000",
-        "sumOpenInterestValue": "5176393337.39056900",
+        "sumOpenInterest": "108022.88100000",
+        "sumOpenInterestValue": "5119461890.01506800",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796998200000
+        "timestamp": 1797044400000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111512.33600000",
-        "sumOpenInterestValue": "5182312790.92800000",
+        "sumOpenInterest": "107986.78700000",
+        "sumOpenInterestValue": "5119210825.84330000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796998500000
+        "timestamp": 1797044700000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111451.94600000",
-        "sumOpenInterestValue": "5196101481.21740000",
+        "sumOpenInterest": "107952.74000000",
+        "sumOpenInterestValue": "5116009891.88800000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796998800000
+        "timestamp": 1797045000000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111456.02200000",
-        "sumOpenInterestValue": "5198203598.29027500",
+        "sumOpenInterest": "107949.34200000",
+        "sumOpenInterestValue": "5119389595.00800000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796999100000
+        "timestamp": 1797045300000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111359.72400000",
-        "sumOpenInterestValue": "5180395086.05306000",
+        "sumOpenInterest": "107952.07300000",
+        "sumOpenInterestValue": "5116701560.84670000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796999400000
+        "timestamp": 1797045600000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111352.19400000",
-        "sumOpenInterestValue": "5163322833.34604700",
+        "sumOpenInterest": "107923.12400000",
+        "sumOpenInterestValue": "5115214187.30952600",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796999700000
+        "timestamp": 1797045900000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111393.41400000",
-        "sumOpenInterestValue": "5128894280.47882900",
+        "sumOpenInterest": "107899.55900000",
+        "sumOpenInterestValue": "5115907950.49801400",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000000000
+        "timestamp": 1797046200000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111389.19500000",
-        "sumOpenInterestValue": "5114490583.02250000",
+        "sumOpenInterest": "107904.09500000",
+        "sumOpenInterestValue": "5118765249.01950000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000300000
+        "timestamp": 1797046500000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111523.70600000",
-        "sumOpenInterestValue": "5112038789.92195800",
+        "sumOpenInterest": "107919.83400000",
+        "sumOpenInterestValue": "5122900560.06300000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000600000
+        "timestamp": 1797046800000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111677.16500000",
-        "sumOpenInterestValue": "5115579415.87137600",
+        "sumOpenInterest": "107910.77300000",
+        "sumOpenInterestValue": "5126269830.23182600",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000900000
+        "timestamp": 1797047100000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111771.90500000",
-        "sumOpenInterestValue": "5106735390.35450000",
+        "sumOpenInterest": "107906.79500000",
+        "sumOpenInterestValue": "5122908604.72252800",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797001200000
+        "timestamp": 1797047400000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111641.05400000",
-        "sumOpenInterestValue": "5114893454.45112900",
+        "sumOpenInterest": "107879.17600000",
+        "sumOpenInterestValue": "5118446172.41360000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797001500000
+        "timestamp": 1797047700000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111610.62200000",
-        "sumOpenInterestValue": "5127226207.83412000",
+        "sumOpenInterest": "107881.32900000",
+        "sumOpenInterestValue": "5118278620.54440000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797001800000
+        "timestamp": 1797048000000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111708.90600000",
-        "sumOpenInterestValue": "5124411474.04740000",
+        "sumOpenInterest": "107846.75800000",
+        "sumOpenInterestValue": "5117898906.05103600",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797002100000
+        "timestamp": 1797048300000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111735.27100000",
-        "sumOpenInterestValue": "5130502076.46587300",
+        "sumOpenInterest": "107907.10400000",
+        "sumOpenInterestValue": "5130322094.07653100",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797002400000
+        "timestamp": 1797048600000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111527.31200000",
-        "sumOpenInterestValue": "5156085489.91993700",
+        "sumOpenInterest": "107883.67100000",
+        "sumOpenInterestValue": "5123396449.67365550",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797002700000
+        "timestamp": 1797048900000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111826.23300000",
-        "sumOpenInterestValue": "5165969390.16120000",
+        "sumOpenInterest": "107978.70300000",
+        "sumOpenInterestValue": "5124701637.99090000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003000000
+        "timestamp": 1797049200000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "111720.70100000",
-        "sumOpenInterestValue": "5183939424.31732400",
+        "sumOpenInterest": "107997.30600000",
+        "sumOpenInterestValue": "5126389846.55854300",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003300000
+        "timestamp": 1797049500000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "110460.47000000",
-        "sumOpenInterestValue": "5122239776.69900000",
+        "sumOpenInterest": "108006.05900000",
+        "sumOpenInterestValue": "5135877845.48513000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003600000
+        "timestamp": 1797049800000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "110398.44800000",
-        "sumOpenInterestValue": "5114937125.35077800",
+        "sumOpenInterest": "107969.93800000",
+        "sumOpenInterestValue": "5137038869.76420200",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003900000
+        "timestamp": 1797050100000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "110435.91600000",
-        "sumOpenInterestValue": "5128832467.55276900",
+        "sumOpenInterest": "107951.75900000",
+        "sumOpenInterestValue": "5132448740.83484500",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797004200000
+        "timestamp": 1797050400000
       },
       {
         "symbol": "BTCUSDT",
-        "sumOpenInterest": "110088.40800000",
-        "sumOpenInterestValue": "5158909031.55041700",
+        "sumOpenInterest": "107954.51000000",
+        "sumOpenInterestValue": "5131822933.35626800",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797004500000
+        "timestamp": 1797050700000
       }
     ],
     "klinesDaily": [
-      [
-        1710633600000,
-        "65351.00",
-        "68972.40",
-        "64559.80",
-        "68447.90",
-        "314890.309",
-        1710719999999,
-        "21028336103.89335",
-        4441202,
-        "157746.931",
-        "10538915981.19096",
-        "0"
-      ],
       [
         1710720000000,
         "68447.90",
@@ -14450,490 +14436,490 @@
         "46903.60",
         "47470.50",
         "45620.90",
-        "46706.10",
-        "192665.755",
+        "46940.80",
+        "252244.971",
         1797033599999,
-        "8976463692.84090",
-        4642000,
-        "97498.668",
-        "4543784059.02240",
+        "11760510141.40580",
+        6164132,
+        "127901.564",
+        "5964609572.07860",
+        "0"
+      ],
+      [
+        1797033600000,
+        "46940.70",
+        "47735.60",
+        "46915.30",
+        "47600.00",
+        "32687.820",
+        1797119999999,
+        "1548201744.65240",
+        814315,
+        "18205.816",
+        "862221971.41480",
         "0"
       ]
     ]
   },
   "BTCUSDC": {
     "ticker24h": {
-      "closeTime": 1797004734479,
-      "count": 1605311,
-      "firstId": 678965386,
-      "highPrice": "47700.0",
-      "lastId": 680570799,
-      "lastPrice": "46674.2",
-      "lastQty": "0.033",
+      "closeTime": 1797051058976,
+      "count": 1373932,
+      "firstId": 679782451,
+      "highPrice": "47733.8",
+      "lastId": 681156454,
+      "lastPrice": "47565.7",
+      "lastQty": "0.001",
       "lowPrice": "45583.8",
-      "openPrice": "47345.2",
-      "openTime": 1796918280000,
-      "priceChange": "-671.0",
-      "priceChangePercent": "-1.417",
-      "quoteVolume": "2657854902.2",
+      "openPrice": "46658.0",
+      "openTime": 1796964600000,
+      "priceChange": "907.7",
+      "priceChangePercent": "1.945",
+      "quoteVolume": "2507525229.0",
       "symbol": "BTCUSDC",
-      "volume": "56829.679",
-      "weightedAvgPrice": "46768.8"
+      "volume": "53754.986",
+      "weightedAvgPrice": "46647.3"
     },
     "fundingRate": {
       "symbol": "BTCUSDC",
-      "markPrice": "46678.52085447",
-      "indexPrice": "46705.40928486",
-      "estimatedSettlePrice": "46462.22514063",
-      "lastFundingRate": "-0.00000086",
+      "markPrice": "47567.10000000",
+      "indexPrice": "47593.66351554",
+      "estimatedSettlePrice": "47536.99526208",
+      "lastFundingRate": "0.00002836",
       "interestRate": "0.00010000",
-      "nextFundingTime": 1797004800000,
-      "time": 1797004738000
+      "nextFundingTime": 1797062400000,
+      "time": 1797051064000
     },
     "openInterest": {
       "symbol": "BTCUSDC",
-      "openInterest": "31674.801",
-      "time": 1797004734078
+      "openInterest": "31940.412",
+      "time": 1797051061499
     },
     "longShortAccount": [
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6967",
-        "longShortRatio": "2.2971",
-        "shortAccount": "0.3033",
-        "timestamp": 1796995800000
+        "longAccount": "0.7069",
+        "longShortRatio": "2.4118",
+        "shortAccount": "0.2931",
+        "timestamp": 1797042300000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6959",
-        "longShortRatio": "2.2884",
-        "shortAccount": "0.3041",
-        "timestamp": 1796996100000
+        "longAccount": "0.7062",
+        "longShortRatio": "2.4037",
+        "shortAccount": "0.2938",
+        "timestamp": 1797042600000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6957",
-        "longShortRatio": "2.2862",
-        "shortAccount": "0.3043",
-        "timestamp": 1796996400000
+        "longAccount": "0.7053",
+        "longShortRatio": "2.3933",
+        "shortAccount": "0.2947",
+        "timestamp": 1797042900000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6959",
-        "longShortRatio": "2.2884",
-        "shortAccount": "0.3041",
-        "timestamp": 1796996700000
+        "longAccount": "0.7058",
+        "longShortRatio": "2.3990",
+        "shortAccount": "0.2942",
+        "timestamp": 1797043200000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6980",
-        "longShortRatio": "2.3113",
-        "shortAccount": "0.3020",
-        "timestamp": 1796997000000
+        "longAccount": "0.7040",
+        "longShortRatio": "2.3784",
+        "shortAccount": "0.2960",
+        "timestamp": 1797043500000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6976",
-        "longShortRatio": "2.3069",
-        "shortAccount": "0.3024",
-        "timestamp": 1796997300000
+        "longAccount": "0.7052",
+        "longShortRatio": "2.3921",
+        "shortAccount": "0.2948",
+        "timestamp": 1797043800000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6974",
-        "longShortRatio": "2.3047",
-        "shortAccount": "0.3026",
-        "timestamp": 1796997600000
+        "longAccount": "0.7047",
+        "longShortRatio": "2.3864",
+        "shortAccount": "0.2953",
+        "timestamp": 1797044100000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6981",
-        "longShortRatio": "2.3124",
-        "shortAccount": "0.3019",
-        "timestamp": 1796997900000
+        "longAccount": "0.7037",
+        "longShortRatio": "2.3750",
+        "shortAccount": "0.2963",
+        "timestamp": 1797044400000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7006",
-        "longShortRatio": "2.3400",
-        "shortAccount": "0.2994",
-        "timestamp": 1796998200000
+        "longAccount": "0.7033",
+        "longShortRatio": "2.3704",
+        "shortAccount": "0.2967",
+        "timestamp": 1797044700000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7001",
-        "longShortRatio": "2.3344",
-        "shortAccount": "0.2999",
-        "timestamp": 1796998500000
+        "longAccount": "0.7027",
+        "longShortRatio": "2.3636",
+        "shortAccount": "0.2973",
+        "timestamp": 1797045000000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7002",
-        "longShortRatio": "2.3356",
-        "shortAccount": "0.2998",
-        "timestamp": 1796998800000
+        "longAccount": "0.7027",
+        "longShortRatio": "2.3636",
+        "shortAccount": "0.2973",
+        "timestamp": 1797045300000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7008",
-        "longShortRatio": "2.3422",
-        "shortAccount": "0.2992",
-        "timestamp": 1796999100000
+        "longAccount": "0.7028",
+        "longShortRatio": "2.3647",
+        "shortAccount": "0.2972",
+        "timestamp": 1797045600000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7015",
-        "longShortRatio": "2.3501",
-        "shortAccount": "0.2985",
-        "timestamp": 1796999400000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.7020",
-        "longShortRatio": "2.3557",
-        "shortAccount": "0.2980",
-        "timestamp": 1796999700000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.7031",
-        "longShortRatio": "2.3681",
-        "shortAccount": "0.2969",
-        "timestamp": 1797000000000
+        "longAccount": "0.7036",
+        "longShortRatio": "2.3738",
+        "shortAccount": "0.2964",
+        "timestamp": 1797045900000
       },
       {
         "symbol": "BTCUSDC",
         "longAccount": "0.7026",
         "longShortRatio": "2.3625",
         "shortAccount": "0.2974",
-        "timestamp": 1797000300000
+        "timestamp": 1797046200000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7018",
-        "longShortRatio": "2.3535",
-        "shortAccount": "0.2982",
-        "timestamp": 1797000600000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.7042",
-        "longShortRatio": "2.3807",
-        "shortAccount": "0.2958",
-        "timestamp": 1797000900000
+        "longAccount": "0.7022",
+        "longShortRatio": "2.3580",
+        "shortAccount": "0.2978",
+        "timestamp": 1797046500000
       },
       {
         "symbol": "BTCUSDC",
         "longAccount": "0.7025",
         "longShortRatio": "2.3613",
         "shortAccount": "0.2975",
-        "timestamp": 1797001200000
+        "timestamp": 1797046800000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7034",
-        "longShortRatio": "2.3715",
-        "shortAccount": "0.2966",
-        "timestamp": 1797001500000
+        "longAccount": "0.7022",
+        "longShortRatio": "2.3580",
+        "shortAccount": "0.2978",
+        "timestamp": 1797047100000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7041",
-        "longShortRatio": "2.3795",
-        "shortAccount": "0.2959",
-        "timestamp": 1797001800000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.7043",
-        "longShortRatio": "2.3818",
-        "shortAccount": "0.2957",
-        "timestamp": 1797002100000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.7038",
-        "longShortRatio": "2.3761",
-        "shortAccount": "0.2962",
-        "timestamp": 1797002400000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.7060",
-        "longShortRatio": "2.4014",
-        "shortAccount": "0.2940",
-        "timestamp": 1797002700000
-      },
-      {
-        "symbol": "BTCUSDC",
-        "longAccount": "0.7042",
-        "longShortRatio": "2.3807",
-        "shortAccount": "0.2958",
-        "timestamp": 1797003000000
+        "longAccount": "0.7015",
+        "longShortRatio": "2.3501",
+        "shortAccount": "0.2985",
+        "timestamp": 1797047400000
       },
       {
         "symbol": "BTCUSDC",
         "longAccount": "0.7023",
         "longShortRatio": "2.3591",
         "shortAccount": "0.2977",
-        "timestamp": 1797003300000
+        "timestamp": 1797047700000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7026",
-        "longShortRatio": "2.3625",
-        "shortAccount": "0.2974",
-        "timestamp": 1797003600000
+        "longAccount": "0.7024",
+        "longShortRatio": "2.3602",
+        "shortAccount": "0.2976",
+        "timestamp": 1797048000000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.7012",
-        "longShortRatio": "2.3467",
-        "shortAccount": "0.2988",
-        "timestamp": 1797003900000
+        "longAccount": "0.7029",
+        "longShortRatio": "2.3659",
+        "shortAccount": "0.2971",
+        "timestamp": 1797048300000
       },
       {
         "symbol": "BTCUSDC",
-        "longAccount": "0.6976",
-        "longShortRatio": "2.3069",
-        "shortAccount": "0.3024",
-        "timestamp": 1797004200000
+        "longAccount": "0.7019",
+        "longShortRatio": "2.3546",
+        "shortAccount": "0.2981",
+        "timestamp": 1797048600000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7014",
+        "longShortRatio": "2.3490",
+        "shortAccount": "0.2986",
+        "timestamp": 1797048900000
       },
       {
         "symbol": "BTCUSDC",
         "longAccount": "0.7016",
         "longShortRatio": "2.3512",
         "shortAccount": "0.2984",
-        "timestamp": 1797004500000
+        "timestamp": 1797049200000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7014",
+        "longShortRatio": "2.3490",
+        "shortAccount": "0.2986",
+        "timestamp": 1797049500000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7007",
+        "longShortRatio": "2.3411",
+        "shortAccount": "0.2993",
+        "timestamp": 1797049800000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7006",
+        "longShortRatio": "2.3400",
+        "shortAccount": "0.2994",
+        "timestamp": 1797050100000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7015",
+        "longShortRatio": "2.3501",
+        "shortAccount": "0.2985",
+        "timestamp": 1797050400000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7012",
+        "longShortRatio": "2.3467",
+        "shortAccount": "0.2988",
+        "timestamp": 1797050700000
+      },
+      {
+        "symbol": "BTCUSDC",
+        "longAccount": "0.7033",
+        "longShortRatio": "2.3704",
+        "shortAccount": "0.2967",
+        "timestamp": 1797051000000
       }
     ],
     "openInterestHist": [
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31903.18500000",
-        "sumOpenInterestValue": "1489308501.41587540",
+        "sumOpenInterest": "31889.94200000",
+        "sumOpenInterestValue": "1509223395.09200000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796995800000
+        "timestamp": 1797042000000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31814.68600000",
-        "sumOpenInterestValue": "1483569711.67760000",
+        "sumOpenInterest": "31887.28200000",
+        "sumOpenInterestValue": "1509939332.17680000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796996100000
+        "timestamp": 1797042300000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31802.97000000",
-        "sumOpenInterestValue": "1485198699.00000000",
+        "sumOpenInterest": "31882.27600000",
+        "sumOpenInterestValue": "1510432376.35195000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796996400000
+        "timestamp": 1797042600000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31792.69500000",
-        "sumOpenInterestValue": "1483319977.92000000",
+        "sumOpenInterest": "31884.34300000",
+        "sumOpenInterestValue": "1510861912.09510000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796996700000
+        "timestamp": 1797042900000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31795.28300000",
-        "sumOpenInterestValue": "1480811329.68915920",
+        "sumOpenInterest": "31891.17400000",
+        "sumOpenInterestValue": "1509881254.79520000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997000000
+        "timestamp": 1797043200000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31789.17800000",
-        "sumOpenInterestValue": "1479786235.90000000",
+        "sumOpenInterest": "31897.13000000",
+        "sumOpenInterestValue": "1513526974.60762400",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997300000
+        "timestamp": 1797043500000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31794.20000000",
-        "sumOpenInterestValue": "1479581250.04000000",
+        "sumOpenInterest": "31893.23400000",
+        "sumOpenInterestValue": "1511066344.36260000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997600000
+        "timestamp": 1797043800000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31737.83900000",
-        "sumOpenInterestValue": "1474298792.36360000",
+        "sumOpenInterest": "31897.94200000",
+        "sumOpenInterestValue": "1509986875.23401170",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796997900000
+        "timestamp": 1797044100000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31757.21600000",
-        "sumOpenInterestValue": "1471518239.18400000",
+        "sumOpenInterest": "31894.47500000",
+        "sumOpenInterestValue": "1510654329.66869450",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796998200000
+        "timestamp": 1797044400000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31793.41000000",
-        "sumOpenInterestValue": "1476683079.54200000",
+        "sumOpenInterest": "31907.56700000",
+        "sumOpenInterestValue": "1511806050.51360000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796998500000
+        "timestamp": 1797044700000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31838.44700000",
-        "sumOpenInterestValue": "1483574231.65847870",
+        "sumOpenInterest": "31905.08200000",
+        "sumOpenInterestValue": "1511136351.30700000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796998800000
+        "timestamp": 1797045000000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31832.77300000",
-        "sumOpenInterestValue": "1483742410.62629910",
+        "sumOpenInterest": "31903.78100000",
+        "sumOpenInterestValue": "1512227692.38047800",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796999100000
+        "timestamp": 1797045300000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31814.65000000",
-        "sumOpenInterestValue": "1479025677.19618750",
+        "sumOpenInterest": "31901.94500000",
+        "sumOpenInterestValue": "1511249367.95650000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796999400000
+        "timestamp": 1797045600000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31805.99100000",
-        "sumOpenInterestValue": "1473608985.59705850",
+        "sumOpenInterest": "31904.92700000",
+        "sumOpenInterestValue": "1511285344.10680000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1796999700000
+        "timestamp": 1797045900000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31816.49100000",
-        "sumOpenInterestValue": "1464120171.80410810",
+        "sumOpenInterest": "31892.19300000",
+        "sumOpenInterestValue": "1511082938.71807220",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000000000
+        "timestamp": 1797046200000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31802.01700000",
-        "sumOpenInterestValue": "1459267352.06200000",
+        "sumOpenInterest": "31892.68900000",
+        "sumOpenInterestValue": "1512124874.28810000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000300000
+        "timestamp": 1797046500000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31834.95500000",
-        "sumOpenInterestValue": "1458299610.08692030",
+        "sumOpenInterest": "31894.60800000",
+        "sumOpenInterestValue": "1513029172.14720000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000600000
+        "timestamp": 1797046800000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31808.68700000",
-        "sumOpenInterestValue": "1456062214.20449880",
+        "sumOpenInterest": "31899.24900000",
+        "sumOpenInterestValue": "1514361011.43057370",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797000900000
+        "timestamp": 1797047100000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31777.83700000",
-        "sumOpenInterestValue": "1450980718.68848200",
+        "sumOpenInterest": "31906.87100000",
+        "sumOpenInterestValue": "1513805169.85988020",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797001200000
+        "timestamp": 1797047400000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31737.94400000",
-        "sumOpenInterestValue": "1453059995.45331290",
+        "sumOpenInterest": "31907.23000000",
+        "sumOpenInterestValue": "1512964269.24800000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797001500000
+        "timestamp": 1797047700000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31722.75700000",
-        "sumOpenInterestValue": "1456358012.00209620",
+        "sumOpenInterest": "31909.15400000",
+        "sumOpenInterestValue": "1512953391.41760000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797001800000
+        "timestamp": 1797048000000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31747.92300000",
-        "sumOpenInterestValue": "1455416859.29670000",
+        "sumOpenInterest": "31907.37200000",
+        "sumOpenInterestValue": "1513140584.49211550",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797002100000
+        "timestamp": 1797048300000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31773.05500000",
-        "sumOpenInterestValue": "1458099927.96976040",
+        "sumOpenInterest": "31918.50600000",
+        "sumOpenInterestValue": "1516419493.40460000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797002400000
+        "timestamp": 1797048600000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31735.00900000",
-        "sumOpenInterestValue": "1466058868.34537770",
+        "sumOpenInterest": "31917.40800000",
+        "sumOpenInterestValue": "1514838484.56960000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797002700000
+        "timestamp": 1797048900000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31747.14900000",
-        "sumOpenInterestValue": "1465705549.74690000",
+        "sumOpenInterest": "31918.42100000",
+        "sumOpenInterestValue": "1513895359.36966920",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003000000
+        "timestamp": 1797049200000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31744.53800000",
-        "sumOpenInterestValue": "1472293670.32010940",
+        "sumOpenInterest": "31924.51900000",
+        "sumOpenInterestValue": "1514597347.21147870",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003300000
+        "timestamp": 1797049500000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31742.07100000",
-        "sumOpenInterestValue": "1470927570.14000000",
+        "sumOpenInterest": "31930.75600000",
+        "sumOpenInterestValue": "1517226429.05923800",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003600000
+        "timestamp": 1797049800000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31739.82200000",
-        "sumOpenInterestValue": "1469498597.55802870",
+        "sumOpenInterest": "31945.77800000",
+        "sumOpenInterestValue": "1518931047.65372250",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797003900000
+        "timestamp": 1797050100000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31750.55400000",
-        "sumOpenInterestValue": "1473583246.35589500",
+        "sumOpenInterest": "31947.03100000",
+        "sumOpenInterestValue": "1517864142.16890000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797004200000
+        "timestamp": 1797050400000
       },
       {
         "symbol": "BTCUSDC",
-        "sumOpenInterest": "31589.18900000",
-        "sumOpenInterestValue": "1479141662.49270000",
+        "sumOpenInterest": "31946.90500000",
+        "sumOpenInterestValue": "1517672863.62050000",
         "CMCCirculatingSupply": "20119925.00000000",
-        "timestamp": 1797004500000
+        "timestamp": 1797050700000
       }
     ],
     "klinesDaily": [
-      [
-        1710633600000,
-        "65300.1",
-        "68927.3",
-        "64552.0",
-        "68396.7",
-        "12842.717",
-        1710719999999,
-        "857444414.2034",
-        362353,
-        "6486.863",
-        "433052440.7014",
-        "0"
-      ],
       [
         1710720000000,
         "68396.8",
@@ -28911,13 +28897,27 @@
         "46877.7",
         "47414.4",
         "45583.8",
-        "46681.0",
-        "41549.676",
+        "46910.0",
+        "56749.993",
         1797033599999,
-        "1934437340.2160",
-        1127759,
-        "20780.123",
-        "967769266.6300",
+        "2644341970.7950",
+        1524129,
+        "28752.772",
+        "1340220666.4450",
+        "0"
+      ],
+      [
+        1797033600000,
+        "46909.9",
+        "47733.8",
+        "46885.1",
+        "47567.1",
+        "6913.062",
+        1797119999999,
+        "327237183.0936",
+        189300,
+        "3736.657",
+        "176879781.6096",
         "0"
       ]
     ]
